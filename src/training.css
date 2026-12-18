@@ -1,0 +1,686 @@
+.focus-word,
+.focus-form {
+  color: #075e59;
+  font-weight: 900;
+  background: linear-gradient(transparent 62%, #8ad3bb59 62%);
+  border-radius: 2px;
+}
+h2 .focus-word,
+h3 .focus-word,
+.quote .focus-word {
+  font-weight: 700;
+}
+.focus-form,
+.quote .focus-form {
+  font-weight: 800;
+  color: #813909;
+  background: #ffe1a0;
+  border-radius: 5px;
+  padding: 0 0.11em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.form-gap {
+  color: var(--green);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.correction > span[lang='es'] {
+  font-size: 19px;
+  font-weight: 750;
+}
+.ground-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  margin-top: 16px;
+  border: 1px solid #a9cab6;
+  background: #e9f2e7;
+  border-radius: 13px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #0e5a56;
+  font-weight: 850;
+}
+.ground-link:hover {
+  background: #d6eadd;
+  border-color: #629a90;
+}
+.ground-link > svg:last-child {
+  margin-left: auto;
+  width: 18px;
+}
+.ground-link em {
+  display: block;
+  font:
+    650 13px/1.45 'Nunito Sans Variable',
+    sans-serif;
+  color: #345d56;
+}
+.study-grid .ground-link {
+  margin-top: 12px;
+  padding: 9px 11px;
+  font-size: 14px;
+}
+.training {
+  width: min(1060px, 100% - var(--edge) * 2);
+  padding-top: 32px;
+}
+.training-head,
+.training-foot,
+.training-tabs,
+.training-tabs a,
+.training-audio,
+.training-actions,
+.word-forms,
+.word-status,
+.flip-row,
+.word-index button,
+.word-art,
+.missed,
+.training-ready {
+  display: flex;
+  align-items: center;
+}
+.training-head,
+.training-foot,
+.flip-row,
+.missed {
+  justify-content: space-between;
+}
+.training-head {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.training h1 {
+  font-size: clamp(32px, 3vw, 42px);
+}
+.city-select {
+  position: relative;
+}
+.city-select svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--green);
+  pointer-events: none;
+}
+.city-select select {
+  padding: 10px 24px 10px 35px;
+  font-size: 15px;
+  font-weight: 750;
+  min-height: 44px;
+  background-color: #fffaf0;
+  border-radius: 12px;
+}
+.training-actions {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.training-head .secondary {
+  color: var(--paper);
+  background: var(--deep);
+  border-color: #28465c;
+}
+.training-head .secondary:hover {
+  background: var(--green);
+}
+.training-tabs {
+  gap: 6px;
+  border-bottom: 1px solid #d5c09b;
+  margin: 19px 0 22px;
+}
+.training-tabs a {
+  gap: 8px;
+  justify-content: center;
+  position: relative;
+  padding: 14px 20px;
+  font-weight: 800;
+  color: #526373;
+  font-size: 16px;
+}
+.training-tabs a svg {
+  height: 20px;
+  width: 20px;
+}
+.training-tabs a[aria-current],
+.training-tabs a:hover {
+  color: var(--green);
+}
+.training-tabs a[aria-current]::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--green);
+  left: 0;
+  right: 0;
+}
+.training-tabs a span {
+  font-size: 13px;
+  line-height: 20px;
+  padding: 1px 9px;
+  border-radius: 14px;
+  color: #625339;
+  background: #ece2c9;
+}
+.training-tabs a[aria-current] span {
+  color: var(--green);
+  background: #d7e8d8;
+}
+.training-tabs a span svg {
+  width: 15px;
+}
+.training-ready {
+  background: #dceee0;
+  padding: 13px;
+  gap: 10px;
+  color: var(--green);
+  margin-bottom: 20px;
+  border-radius: 12px;
+  font-weight: 750;
+}
+.training .panel {
+  margin: 0;
+  padding: 24px 28px;
+}
+.training h2 {
+  font-size: 23px;
+}
+.training small {
+  letter-spacing: 0.11em;
+}
+.training-foot {
+  margin-top: 12px;
+}
+.word-book {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 22px;
+}
+.training .word-face {
+  background: radial-gradient(ellipse at 50% 33%, #fffdf5 30%, #fff6df);
+  box-shadow:
+    0 3px 7px #4435181c,
+    inset 0 0 0 5px #fffaf0,
+    inset 0 0 0 6px #ead7ac;
+  text-align: center;
+}
+.word-status {
+  gap: 4px;
+  color: #116961;
+  font-weight: 800;
+  font-size: 14px;
+}
+.flip-row {
+  margin: 6px 0 12px;
+}
+.flip-row button,
+.back-review {
+  display: grid;
+  place-items: center;
+  border: 1px solid #d6bd8b;
+  color: var(--ink);
+  background: #fffcf2;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  flex: none;
+}
+.flip-row button:hover,
+.back-review:hover {
+  background: #f8eaca;
+}
+.word-art {
+  position: relative;
+  justify-content: center;
+  flex: none;
+  width: 210px;
+  height: 182px;
+  mix-blend-mode: multiply;
+}
+.word-art i {
+  display: block;
+  width: 182px;
+  aspect-ratio: 1;
+  background-repeat: no-repeat;
+  background-size: 400% 400%;
+  mask-image: radial-gradient(ellipse at center, #000 64%, #000c 73%, transparent 86%);
+}
+.clock-face {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 3px 1px #88582b25);
+}
+.clock-face path {
+  transform-origin: center;
+}
+.flip-row .clock-face path {
+  animation: setClock 0.6s ease-out;
+}
+@keyframes setClock {
+  from {
+    transform: rotate(0);
+  }
+}
+.flip-row .word-art,
+.recall-visual .word-art {
+  animation: showCard 0.24s ease-out;
+}
+.count-2 i {
+  width: 58%;
+  flex: none;
+}
+.count-2 i + i {
+  margin-left: -14%;
+  transform: translateY(12%);
+  animation: addSecond 0.45s ease-out;
+}
+.word-face h2 {
+  font-size: clamp(28px, 2.4vw, 36px);
+  color: var(--green);
+  overflow-wrap: anywhere;
+}
+.word-face h2 + p {
+  margin-top: 3px;
+  font-size: 19px;
+  font-weight: 700;
+}
+.training-audio {
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.word-face .training-audio,
+.word-face .training-actions {
+  justify-content: center;
+}
+.word-face .training-actions {
+  margin-top: 17px;
+  gap: 22px;
+}
+.word-forms {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 17px 0;
+}
+.word-forms button {
+  font-size: 15px;
+  padding: 8px 14px;
+  border: 1px solid #c9b895;
+  background: #fffdf6;
+  border-radius: 24px;
+}
+.word-forms button:hover {
+  border-color: var(--green);
+}
+.word-forms button[aria-pressed='true'] {
+  border-color: var(--green);
+  background: #dcece3;
+  color: #075e59;
+  box-shadow: 0 0 0 1px var(--green);
+}
+.memory-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  background: #f6ead0;
+  padding: 13px 15px;
+  border-radius: 13px;
+  margin: 16px 0 0;
+}
+.memory-note svg {
+  color: #925318;
+  width: 20px;
+}
+.memory-note p {
+  font-weight: 650;
+  color: #51452d;
+}
+.training .word-index {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  gap: 14px;
+  min-width: 0;
+}
+.word-index .row b {
+  font-weight: 750;
+  color: #627272;
+  font-size: 14px;
+}
+.word-search {
+  position: relative;
+  display: block;
+}
+.word-search svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--green);
+}
+.word-search input {
+  padding: 10px 10px 10px 38px;
+}
+.word-list {
+  flex: auto;
+  height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 3px;
+  scrollbar-color: #d8c29b transparent;
+}
+.word-index button {
+  width: 100%;
+  padding: 10px 11px;
+  gap: 12px;
+  text-align: left;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  margin-bottom: 4px;
+}
+.word-index button[aria-current],
+.word-index button:hover {
+  border-color: #92b8a4;
+  background: #e8f2e8;
+}
+.word-index button[aria-current] b {
+  color: var(--green);
+}
+.word-index button > span > span {
+  display: block;
+  font-size: 14px;
+  color: #556670;
+  font-weight: 600;
+  margin-top: 2px;
+}
+.word-index button svg {
+  margin-left: auto;
+  color: var(--green);
+}
+.word-index .word-art {
+  width: 46px;
+  height: 46px;
+}
+.word-index .count-1 i {
+  width: 100%;
+}
+.grammar-book {
+  display: grid;
+  gap: 16px;
+}
+.grammar-book .row {
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.grammar-book .row h2 {
+  color: var(--green);
+  font-size: 26px;
+}
+.grammar-book .panel > p {
+  font-size: 16px;
+}
+.pattern-examples,
+.paper-skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.pattern-examples > div,
+.paper-skills > div {
+  border-radius: 14px;
+  background: #f6edd8;
+  padding: 18px;
+}
+.pattern-examples p {
+  margin: 5px 0;
+}
+.pattern-examples .quote {
+  font-size: 20px;
+}
+.training-paper .training-actions,
+.practice-card .training-actions {
+  margin-top: 22px;
+}
+.checkpoint-goal {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #e4efe3;
+  color: #174e4a;
+}
+.checkpoint-goal p {
+  margin-top: 4px;
+}
+.paper-skills strong {
+  display: block;
+  margin-top: 6px;
+  color: var(--green);
+}
+.paper-skills {
+  margin-bottom: 18px;
+}
+.training .practice-card {
+  max-width: 620px;
+  margin: 0 auto;
+}
+.practice-card .progress {
+  margin-top: 9px;
+}
+.practice-card h2 {
+  margin-bottom: 15px;
+}
+.practice-card h2:focus {
+  outline: none;
+}
+.practice-card .feedback p {
+  margin-top: 7px;
+}
+.practice-card .feedback {
+  scroll-margin-bottom: calc(80px + var(--bottom, 0px));
+}
+.practice-card .feedback .quote {
+  margin-top: 10px;
+}
+.practice-card .example .training-audio {
+  margin: 0;
+}
+.practice-card .back-review {
+  width: 34px;
+  height: 34px;
+}
+.practice-card .missed {
+  margin-top: 12px;
+  gap: 10px;
+  border-bottom: 1px solid #e6d9bb;
+  padding-bottom: 12px;
+}
+.practice-card .missed .sound {
+  flex: none;
+}
+.recall-visual {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.recall-visual .word-art {
+  width: 162px;
+  height: 120px;
+}
+.recall-visual .word-art i {
+  max-width: 120px;
+}
+.recall-visual b {
+  color: var(--green);
+  font-size: 19px;
+}
+@keyframes showCard {
+  from {
+    opacity: 0.3;
+    transform: translateY(5px);
+  }
+}
+@keyframes addSecond {
+  from {
+    opacity: 0;
+    transform: translate(-20%, 12%);
+  }
+}
+@media (min-width: 901px) and (max-width: 1150px) {
+  nav {
+    gap: 6px;
+  }
+  nav a {
+    font-size: 15px;
+    padding: 0 5px;
+    gap: 5px;
+  }
+  .account {
+    gap: 12px;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .brand img {
+    width: 38px;
+  }
+}
+@media (min-width: 721px) and (max-width: 900px) {
+  nav {
+    gap: 6px;
+  }
+  nav a {
+    flex-direction: column;
+    gap: 0;
+    font-size: 13px;
+    padding: 0 7px;
+  }
+}
+@media (max-width: 760px) {
+  .training {
+    padding-top: 13px;
+  }
+  .training h1 {
+    font-size: 30px;
+  }
+  .training-head {
+    gap: 9px;
+  }
+  .training-head .training-actions {
+    width: 100%;
+    gap: 8px;
+  }
+  .city-select {
+    flex: 1;
+  }
+  .city-select select {
+    padding-right: 10px;
+    max-width: 100%;
+  }
+  .training-head .secondary {
+    padding: 10px 11px;
+    font-size: 14px;
+  }
+  .training small {
+    font-size: 11px;
+  }
+  .training-tabs {
+    gap: 0;
+    margin: 9px 0 12px;
+  }
+  .training-tabs a {
+    font-size: 14px;
+    padding: 7px 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .training-tabs a > svg {
+    display: none;
+  }
+  .training-tabs a span {
+    font-size: 12px;
+  }
+  .word-book {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .training .panel {
+    padding: 18px;
+  }
+  .word-face {
+    scroll-margin-top: 12px;
+  }
+  .word-face .word-art {
+    width: 165px;
+    height: 124px;
+  }
+  .word-face .word-art i {
+    max-width: 124px;
+  }
+  .flip-row {
+    margin: 4px 0;
+  }
+  .word-face .training-audio,
+  .word-face .training-actions {
+    margin-top: 10px;
+  }
+  .word-forms {
+    margin: 10px 0;
+  }
+  .memory-note {
+    padding: 10px 12px;
+    margin-top: 10px;
+  }
+  .word-face h2 + p {
+    font-size: 17px;
+  }
+  .word-face .training-actions {
+    gap: 10px;
+  }
+  .word-index .word-list {
+    height: 360px;
+  }
+  .pattern-examples,
+  .paper-skills {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .training .primary,
+  .training .secondary {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+  .pattern-examples > div,
+  .paper-skills > div {
+    padding: 12px;
+  }
+}
+@media (max-width: 390px) {
+  nav a {
+    padding: 0 1px;
+    font-size: 11px;
+  }
+  .training .panel {
+    padding: 16px;
+  }
+  .training-tabs a {
+    font-size: 13px;
+  }
+  .word-face .training-actions .primary {
+    padding: 10px;
+  }
+  .word-face .training-actions .link {
+    gap: 1px;
+  }
+}

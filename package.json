@@ -1,0 +1,30 @@
+{
+  "name": "la-ruta",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run src",
+    "test:e2e": "playwright test",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" e2e playwright.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/lora": "^5.2.0",
+    "@fontsource-variable/nunito-sans": "^5.2.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "7.1.12",
+    "vitest": "4.0.6"
+  }
+}
